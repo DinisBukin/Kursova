@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "271236958404",
+    "project_id": "kursova-med",
+    "storage_bucket": "kursova-med.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271236958404:android:678ceb357b472efb52a191",
+        "android_client_info": {
+          "package_name": "com.example.kursova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_h7DBzWbznJZt4pVkxA_WGyGlabRGj-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
